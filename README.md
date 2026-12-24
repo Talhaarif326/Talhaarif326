@@ -1,82 +1,68 @@
 <div align="center">
 
 # Talha Arif
-### Flutter Developer · Mobile App Engineer · Learning Backend
 
-<br/>
+### Flutter Developer · Full-Stack Mobile Engineer
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![BLoC](https://img.shields.io/badge/Flutter%20BLoC-0175C2?style=for-the-badge&logo=flutter&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+I build clean, production-minded applications across Flutter, Firebase, Node.js, Express, MongoDB, and PostgreSQL.
+
+[![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://flutter.dev)
+[![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)](https://dart.dev)
+[![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)](https://firebase.google.com)
+[![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org)
+[![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)](https://mongodb.com)
 
 </div>
 
----
+## About
 
-I'm a **Flutter developer** who builds mobile apps with **Clean Architecture**, scalable **state management (BLoC & Riverpod)**, Firebase integration, and REST API consumption. I care about writing maintainable, testable code, and I'm working toward production-grade standards.
+Flutter and Dart developer focused on maintainable mobile applications and the backend systems that power them. I use Clean Architecture, BLoC, Riverpod, Firebase, REST APIs, and secure authentication to build complete product experiences.
 
-I'm now expanding into **backend engineering** with **Node.js, Express, PostgreSQL, and Docker**, so I can build the APIs my Flutter apps talk to.
+## Featured Projects
 
----
+| Project | Stack | What it demonstrates |
+| --- | --- | --- |
+| [Zeptra](https://github.com/Talhaarif326/Zeptra) | Flutter · BLoC · Freezed · Dio · Express · MongoDB | Full-stack tour platform with JWT authentication, OTP password recovery, tours, reviews, discovery, filtering, and location-based queries |
+| [Whisper](https://github.com/Talhaarif326/whisper) | Flutter · BLoC · Firebase · FCM | Clean-architecture chat app with authentication, onboarding, contacts, direct messaging, settings, and Firebase services |
+| [URL Shortener API](https://github.com/Talhaarif326/url-shortner-typscript) | TypeScript · Express · MongoDB · Zod · JWT | Typed REST backend with user signup, validation, password hashing, health checks, and Vitest/Supertest coverage |
+| [Weather Application](https://github.com/Talhaarif326/Weather-Application) | Flutter · Riverpod · REST API · SQLite | Location-based weather forecasts with offline caching, AI chat, and local persistence |
+| [Coursify](https://github.com/Talhaarif326/coursify-flutter) | Flutter · REST API · Firebase | Mobile learning experience for browsing and managing course content |
 
-## What I Build
+## Core Skills
 
-| Project | Stack | Description |
-|---------|-------|-------------|
-| [Weather Application](https://github.com/Talhaarif326/Weather-Application) | Flutter · Riverpod · REST API · SQLite | Real-time weather app with location-based forecasts, Gemini AI chat, offline caching, and push notifications |
-| [Whisper](https://github.com/Talhaarif326/whisper) | Flutter · BLoC · Freezed · Firebase | Real-time chat app with auth flow, contact discovery, and private one-to-one chatrooms |
-| [Favorite Places](https://github.com/Talhaarif326/favorite_places) | Flutter · SQLite · Google Maps | Save and manage favourite locations with camera, maps integration, and local storage |
-| [Expense Tracker](https://github.com/Talhaarif326/expense-tracker-python) | Flutter · SQLite · Clean Architecture | Personal finance tracker with category management and persistent local storage |
-| [URL Shortener](https://github.com/Talhaarif326/url_shortner) | Node.js · Express · PostgreSQL · Drizzle ORM · Docker | REST API with JWT authentication, Zod validation, and a layered controller/service/model structure |
-
----
-
-## Tech Stack
-
-```
-Mobile            →  Flutter, Dart
-State Management  →  BLoC / Cubit, Riverpod, Provider, Streams
-Architecture      →  Clean Architecture, MVVM, MVC, Repository Pattern
-Code Generation   →  Freezed, json_serializable
-Backend (Firebase)→  Auth, Firestore, Storage
-Backend (Node)    →  Node.js, Express, JWT, Zod            
-Database          →  SQLite, Firestore, PostgreSQL, Drizzle ORM
-Networking        →  REST APIs, HTTP, JSON
-Tools             →  Git, GitHub, Docker , pnpm
+```text
+Mobile         Flutter · Dart · BLoC · Riverpod · Clean Architecture
+Backend        Node.js · Express · REST APIs · JWT · Zod
+Databases      Firebase · Firestore · MongoDB · Mongoose · PostgreSQL
+Networking     Dio · Retrofit · HTTP · JSON · Secure storage
+Tooling        Git · GitHub · Docker · Vitest · Freezed · Build Runner
 ```
 
----
+## Currently Building
 
-## Currently
+- Expanding Zeptra with stronger testing and production-ready API patterns
+- Building a TypeScript URL shortener backend with validation and authentication
+- Improving architecture, testing, and reusable patterns across Flutter projects
 
-- Deepening expertise in **Clean Architecture** with **BLoC** state management
-- Writing testable, layered code (data · domain · presentation) with TDD in mind
-- Integrating **Firebase** services into Flutter apps
-- Growing my backend skills with **Node.js, Express, and PostgreSQL**
-- Open to **Flutter Developer** roles and internships
-
----
-
-## Connect With Me
+## GitHub Stats
 
 <div align="center">
 
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/TalhaArif794)
- 
+![Talha's GitHub stats](https://github-readme-stats.vercel.app/api?username=Talhaarif326&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Talhaarif326&layout=compact&theme=tokyonight&hide_border=true)
+
+</div>
+
+## Connect
+
+<div align="center">
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/talha-arif-247b67291)
- 
+[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/TalhaArif794)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Talhaarif326)
 
-<br/>
-
-📫 Reach me on X/Twitter **[@TalhaArif794](https://x.com/TalhaArif794)**
- · 
-💼 Open to Flutter opportunities
- · 
-🔗 [github.com/Talhaarif326](https://github.com/Talhaarif326)
+📍 Dargai, Khyber Pakhtunkhwa, Pakistan
 
 </div>
